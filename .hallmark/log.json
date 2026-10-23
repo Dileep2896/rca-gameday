@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-10-22",
+    "macrostructure": "Workbench",
+    "theme": "custom graphite/teal",
+    "nav": "workspace tabs and incident side rail",
+    "footer": "Ft2 inline-rule single line",
+    "enrichment": "functional SVG topology and charts",
+    "brief": "RCA GameDay",
+    "axes": { "paper": "dark", "display": "sans", "accent": "teal" }
+  }
+]

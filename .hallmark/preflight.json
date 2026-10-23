@@ -1,0 +1,8 @@
+{
+  "source": "Project brief",
+  "framework": "React 19 + Vite 6",
+  "fonts": ["IBM Plex Sans", "JetBrains Mono"],
+  "palette": "dark graphite / teal with light alternative",
+  "motion": "motion/react with reduced-motion support",
+  "scope": "Local console, benchmark, five-scene explainer"
+}
