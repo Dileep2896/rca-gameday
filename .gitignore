@@ -1,0 +1,15 @@
+.cache/
+node_modules/
+.venv/
+dist/
+.trailer/
+brag-output/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+coverage/
+.DS_Store
+# Private research inputs, not part of the public project
+PLAN.md
+RESEARCH.md

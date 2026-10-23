@@ -1,0 +1,24 @@
+{
+  "target": [
+    0.65,
+    0.9
+  ],
+  "tuningSeeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "devTop1": 0.8333333333333334,
+  "weightsHash": "0534cce6942baccb4de97ecd6b1e92ff59769e69795854ad22444148ba9839ee",
+  "generatorParametersHash": "c868b751896e0a2ce3a6c1941efcfff8d007b915df14ba7cfc319f6496ee42a1",
+  "implementationHash": "2f7b9420f7ae756e5130f3be99cdaee8e293530b7511b0427cf6f18a5233dcd3"
+}
